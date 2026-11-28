@@ -278,8 +278,8 @@ modules:
       - -Dsystemd=false
     sources:
       - type: archive
-        url: https://recoll.org/recoll-1.46.0.tar.gz
-        sha256: eaf0226d9eb695aef140a84e3259e8dfe435c043bb897573c954e9a3ade63d24
+        url: https://recoll.org/recoll-1.46.1.tar.gz
+        sha256: 117f0ed4acafbf08f72062ae57ac368c5fcd6548651a8ba693c92db15d69fe16
         x-checker-data:
           type: anitya
           project-id: 6256
