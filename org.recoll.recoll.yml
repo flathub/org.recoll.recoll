@@ -174,8 +174,8 @@ modules:
       - make install
     sources:
       - type: archive
-        url: https://downloads.sourceforge.net/project/exiftool/Image-ExifTool-13.60.tar.gz
-        sha256: c8e3c42576f46d862e4cd9c192989776e7363931e890c95056bcd6293e83ea36
+        url: https://downloads.sourceforge.net/project/exiftool/Image-ExifTool-13.65.tar.gz
+        sha256: bf3b7b3ab7da81a22245f53b77929cddcb1c5d22aeb9d77bb55905e265338b01
         x-checker-data:
           type: anitya
           project-id: 6175
